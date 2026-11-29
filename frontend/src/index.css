@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .card {
+    @apply rounded-xl bg-white p-6 shadow-md;
+  }
+  .btn-dark {
+    @apply rounded-lg bg-slate-900 px-4 py-2.5 font-semibold text-white transition hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .input {
+    @apply w-full rounded-lg border border-gray-300 bg-white px-3 py-2.5 text-gray-900 focus:border-slate-900 focus:outline-none focus:ring-1 focus:ring-slate-900;
+  }
+}
